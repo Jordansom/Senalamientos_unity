@@ -1,0 +1,776 @@
+fileFormatVersion: 2
+guid: 4bd3dd4f0ac08704d8d1656b07246eed
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Alpinismo"
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 2652
+        width: 398
+        height: 403
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b36885e3175f02419777ccefa0b94cb
+      internalID: -1862755395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Artesanias"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 2656
+        width: 388
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e89f6e5a463e745b2ba1a84bc55729
+      internalID: 342463191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Ba\xF1os"
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 2654
+        width: 390
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90002ff7f4c312e4bbef88a5ae640e75
+      internalID: -278562721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Buceo"
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 2658
+        width: 379
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4036f8fe4d598c4d89ffb241199c586
+      internalID: -483437526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Botes_de_basura"
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 2653
+        width: 394
+        height: 393
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 627498ad6b65d8c4097fe18cc504bf47
+      internalID: -144040044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Cascada"
+      rect:
+        serializedVersion: 2
+        x: 3095
+        y: 2657
+        width: 380
+        height: 389
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70857c5f2e5b964c8c6dc68d598475f
+      internalID: 944833905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Caseta_telef\xF3nica"
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 2056
+        width: 386
+        height: 391
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7fe9f55c4f34b45928d753b71f30e1
+      internalID: -321555905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Comedor_al_aire_libre"
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 2061
+        width: 387
+        height: 388
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 249eb4193205d3c43b3cf21595ceef88
+      internalID: 1971886919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Estaci\xF3n_de_ferrocarriles"
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 2056
+        width: 389
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5d6662bcd674448a2578fd8aeedcfd
+      internalID: 354177736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Estaci\xF3n_de_servicio"
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 2053
+        width: 388
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 829621a2e4e823e4f90312149a0e713a
+      internalID: 1731365876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Excursion"
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 2061
+        width: 374
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f6a13fe8388d584f84630f7cacb7a42
+      internalID: -1619810978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Fin_de_autopista"
+      rect:
+        serializedVersion: 2
+        x: 3113
+        y: 2069
+        width: 370
+        height: 382
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 719a60f14d32f5548ad87e2853c7b991
+      internalID: 2115411754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Hospedaje"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1453
+        width: 386
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 491ec76ce38ebb1468fadb1be7ad55f3
+      internalID: -1209317094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Juegos_infantiles"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1449
+        width: 408
+        height: 404
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5022739f5ee78f4aa0eb7be7d2c397d
+      internalID: -2063077584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Monumento_religioso"
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 1455
+        width: 396
+        height: 396
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3951a8751d38ef743a811f4e22305cda
+      internalID: -1082084533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Natacion"
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 1454
+        width: 393
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86cb00cd14b5182418ad8dbaf215e23c
+      internalID: -1884651061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Oficina_de_correos"
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 1459
+        width: 383
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5858555fb8d01649a3799f57fbd802c
+      internalID: -92838889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Oficinas_de_informaci\xF3n"
+      rect:
+        serializedVersion: 2
+        x: 3113
+        y: 1468
+        width: 374
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f07d1b80c9f60845a2b7355763bd08a
+      internalID: -1135907940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Parque_nacional"
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 849
+        width: 392
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4c7aac1ae463094a9b4a026137a435c
+      internalID: 263491045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Playa"
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 863
+        width: 369
+        height: 374
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af90722c471f444e90e24a2671eabd2
+      internalID: -1695460340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Pesca"
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 857
+        width: 388
+        height: 393
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b0c77d00c8493a49b3bbc3954134e7f
+      internalID: 445540975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Primeros_auxilios"
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 868
+        width: 443
+        height: 390
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6fb01c54445b864b90289fe5239983c
+      internalID: -122441534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Restaurantes"
+      rect:
+        serializedVersion: 2
+        x: 2491
+        y: 853
+        width: 393
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73db07dc7e16b6e428199927afcad5e9
+      internalID: 1552752860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Sitio_hist\xF3rico"
+      rect:
+        serializedVersion: 2
+        x: 3110
+        y: 866
+        width: 371
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d2381581d3f424b98ae83a0ece4b7b
+      internalID: 77526943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Taller_mec\xE1nico"
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 253
+        width: 394
+        height: 396
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 482e456deecde3e499fd8579783f021f
+      internalID: 2048481416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Volcan"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 252
+        width: 386
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90d45c688c9dd9545a85fa6958eca83a
+      internalID: -712348535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Zona_de_acampar"
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 253
+        width: 394
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c74fc4da35c58f4e994b9617e0b9125
+      internalID: 922920193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_informativas_Zona_tur\xEDstica"
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 259
+        width: 393
+        height: 396
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f800d777e5cccf4c968455a4a62e335
+      internalID: 1935001386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cae84ff9f3ae543409979e1f78cbefab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":5.0},"gridSpriteSize":{"x":600.0,"y":680.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "se\xF1ales_informativas_Alpinismo": -1862755395
+      "se\xF1ales_informativas_Artesanias": 342463191
+      "se\xF1ales_informativas_Ba\xF1os": -278562721
+      "se\xF1ales_informativas_Botes_de_basura": -144040044
+      "se\xF1ales_informativas_Buceo": -483437526
+      "se\xF1ales_informativas_Cascada": 944833905
+      "se\xF1ales_informativas_Caseta_telef\xF3nica": -321555905
+      "se\xF1ales_informativas_Comedor_al_aire_libre": 1971886919
+      "se\xF1ales_informativas_Estaci\xF3n_de_ferrocarriles": 354177736
+      "se\xF1ales_informativas_Estaci\xF3n_de_servicio": 1731365876
+      "se\xF1ales_informativas_Excursion": -1619810978
+      "se\xF1ales_informativas_Fin_de_autopista": 2115411754
+      "se\xF1ales_informativas_Hospedaje": -1209317094
+      "se\xF1ales_informativas_Juegos_infantiles": -2063077584
+      "se\xF1ales_informativas_Monumento_religioso": -1082084533
+      "se\xF1ales_informativas_Natacion": -1884651061
+      "se\xF1ales_informativas_Oficina_de_correos": -92838889
+      "se\xF1ales_informativas_Oficinas_de_informaci\xF3n": -1135907940
+      "se\xF1ales_informativas_Parque_nacional": 263491045
+      "se\xF1ales_informativas_Pesca": 445540975
+      "se\xF1ales_informativas_Playa": -1695460340
+      "se\xF1ales_informativas_Primeros_auxilios": -122441534
+      "se\xF1ales_informativas_Restaurantes": 1552752860
+      "se\xF1ales_informativas_Sitio_hist\xF3rico": 77526943
+      "se\xF1ales_informativas_Taller_mec\xE1nico": 2048481416
+      "se\xF1ales_informativas_Volcan": -712348535
+      "se\xF1ales_informativas_Zona_de_acampar": 922920193
+      "se\xF1ales_informativas_Zona_tur\xEDstica": 1935001386
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

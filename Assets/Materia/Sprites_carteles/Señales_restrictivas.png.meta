@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: f61a3b248450060428db81d3f9ab1509
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Alto"
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 2360
+        width: 697
+        height: 697
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 763c0aa4233ab6c478cce7a5eaabf857
+      internalID: -1194285340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Altura_restringida"
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 2770
+        width: 281
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1df778c5a01ebb418d6799fc6bbc133
+      internalID: -1871825755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Anchura_restringida"
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 2764
+        width: 282
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6cfc957131035d4582672346f97e1fc
+      internalID: -1695290991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Ceda_el_paso"
+      rect:
+        serializedVersion: 2
+        x: 2445
+        y: 2600
+        width: 509
+        height: 451
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b409f3017af44fb41ba04ff6bd8b9220
+      internalID: 637026174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Circulaci\xF3n"
+      rect:
+        serializedVersion: 2
+        x: 3156
+        y: 2761
+        width: 285
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e02923ba7f4d81a4a9ace8af97e4cc1b
+      internalID: -354564718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Conservar_la_derecha"
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 2161
+        width: 287
+        height: 287
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c184a570a3e8af46af33f45e7be4199
+      internalID: -793577522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Doble_circulaci\xF3n"
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 2166
+        width: 285
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea6fe3669234754ab35d99336662c59
+      internalID: 46547611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Estacionamiento"
+      rect:
+        serializedVersion: 2
+        x: 3159
+        y: 2163
+        width: 285
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 539144f7fc5821b4497843e1f5f4cbfa
+      internalID: 26008469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Inspecci\xF3n"
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1569
+        width: 285
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc89bc495e55f3749b61ead8694c83df
+      internalID: 306173641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_No_parar"
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 1566
+        width: 284
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b744357bd37f6648a1e9b9e0c6e3162
+      internalID: -1239108392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Uso_obligatorio_de_cintur\xF3n_de_seguridad"
+      rect:
+        serializedVersion: 2
+        x: 2554
+        y: 1569
+        width: 285
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07075599780fe274fa42f989068344d4
+      internalID: -576984076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Parada_prohibida"
+      rect:
+        serializedVersion: 2
+        x: 3161
+        y: 1563
+        width: 284
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70827b8a439489744bf8738d045a7925
+      internalID: -1404236565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Peso_restringido"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 962
+        width: 284
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d1b8ed3a5f8ed428aca959c66ab8e4
+      internalID: 297302367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Prohibido_el_paso_a_maquinaria_agr\xEDcolas"
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 963
+        width: 284
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb2569f5d2dc6f469dd5b982b181821
+      internalID: 398520238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Prohibido_el_paso_a_motocicletas_veh\xEDculos_pesado_y_bicicletas"
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 964
+        width: 285
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723de883086dc154b91b5713740cacbc
+      internalID: 1659349267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Prohibido_el_paso_a_peatones"
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 965
+        width: 285
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9f6cb35d1e2554ea557c8931f9a5b1
+      internalID: 639170910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Prohibido_estacionarse"
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 962
+        width: 282
+        height: 287
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d6fc7609e137a04191272d8cce0d345
+      internalID: 2081467843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_No_rebasar"
+      rect:
+        serializedVersion: 2
+        x: 3158
+        y: 967
+        width: 283
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc2e843543a93940a6915cc2b9e21b7
+      internalID: 1885704584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Prohibido_seguir_de_frente"
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 361
+        width: 284
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c154f6554d338c147bb2c2eef5188c41
+      internalID: -1762995972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Prohibido_usar_el_claxon"
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 365
+        width: 284
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77f89c687a639fe478b3260d945efd8d
+      internalID: -701015370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Retorno_prohibido"
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 363
+        width: 282
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43aeb204202869041bd51258d20a1929
+      internalID: -264653314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Velocidad_m\xE1xima"
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 367
+        width: 283
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ad8c1653ba207e41a393602d40f62d8
+      internalID: -1796068926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Vuelta_a_la_derecha_prohibida"
+      rect:
+        serializedVersion: 2
+        x: 2554
+        y: 362
+        width: 284
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11c42eb42a112c04781153612bc51ee7
+      internalID: 1777252822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Se\xF1ales_restrictivas_Vuelta_continua"
+      rect:
+        serializedVersion: 2
+        x: 3154
+        y: 359
+        width: 285
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baba16f8ed5fcd64cb6a5fec5869f402
+      internalID: 1771048712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8f019a9045cbce647b8303606a9ed749
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":5.0},"gridSpriteSize":{"x":600.0,"y":680.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      A: -1871825755
+      "Se\xF1ales_restrictivas_Alto": -1194285340
+      "Se\xF1ales_restrictivas_Altura_restringida": -1871825755
+      "Se\xF1ales_restrictivas_Anchura_restringida": -1695290991
+      "Se\xF1ales_restrictivas_Ceda_el_paso": 637026174
+      "Se\xF1ales_restrictivas_Circulaci\xF3n": -354564718
+      "Se\xF1ales_restrictivas_Conservar_la_derecha": -793577522
+      "Se\xF1ales_restrictivas_Doble_circulaci\xF3n": 46547611
+      "Se\xF1ales_restrictivas_Estacionamiento": 26008469
+      "Se\xF1ales_restrictivas_Inspecci\xF3n": 306173641
+      "Se\xF1ales_restrictivas_No_parar": -1239108392
+      "Se\xF1ales_restrictivas_No_rebasar": 1885704584
+      "Se\xF1ales_restrictivas_Parada_prohibida": -1404236565
+      "Se\xF1ales_restrictivas_Peso_restringido": 297302367
+      "Se\xF1ales_restrictivas_Prohibido_el_paso_a_maquinaria_agr\xEDcolas": 398520238
+      "Se\xF1ales_restrictivas_Prohibido_el_paso_a_motocicletas_veh\xEDculos_pesado_y_bicicletas": 1659349267
+      "Se\xF1ales_restrictivas_Prohibido_el_paso_a_peatones": 639170910
+      "Se\xF1ales_restrictivas_Prohibido_estacionarse": 2081467843
+      "Se\xF1ales_restrictivas_Prohibido_seguir_de_frente": -1762995972
+      "Se\xF1ales_restrictivas_Prohibido_usar_el_claxon": -701015370
+      "Se\xF1ales_restrictivas_Retorno_prohibido": -264653314
+      "Se\xF1ales_restrictivas_Uso_obligatorio_de_cintur\xF3n_de_seguridad": -576984076
+      "Se\xF1ales_restrictivas_Velocidad_m\xE1xima": -1796068926
+      "Se\xF1ales_restrictivas_Vuelta_a_la_derecha_prohibida": 1777252822
+      "Se\xF1ales_restrictivas_Vuelta_continua": 1771048712
+      "Se\xF1ales_restrictivas_sinfondo_0": 436044393
+      "Se\xF1ales_restrictivas_sinfondo_10": 1570874502
+      "Se\xF1ales_restrictivas_sinfondo_6": 822563895
+      "Se\xF1ales_restrictivas_sinfondo_7": -338468362
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

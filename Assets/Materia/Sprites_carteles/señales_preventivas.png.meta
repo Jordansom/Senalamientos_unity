@@ -1,0 +1,940 @@
+fileFormatVersion: 2
+guid: a8033622caaea65459c92e8714d204f6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Alto_proximo"
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 6050
+        width: 629
+        height: 634
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23782e93d33934949b9cdcaae56c2c92
+      internalID: 146055572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Bifurcacion"
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 6049
+        width: 623
+        height: 624
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce5e9d43a663cb14eaca556433f5e4ea
+      internalID: -1716643517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Bifurcacion_en_Y"
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 6054
+        width: 623
+        height: 626
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba46d77740ac7b47990ffcd2b6d57a4
+      internalID: 123570223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Camino_Dividido"
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 6043
+        width: 624
+        height: 630
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e4c4e21d175a6e4e8e03a55209b1e62
+      internalID: 1480350781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Camino_Sinuoso"
+      rect:
+        serializedVersion: 2
+        x: 4815
+        y: 6047
+        width: 628
+        height: 630
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04ce6bdcf4fa323459304616c05796a5
+      internalID: -1169634606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Ciclistas"
+      rect:
+        serializedVersion: 2
+        x: 6021
+        y: 6051
+        width: 622
+        height: 629
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c80e37f51d9ee4c8160b62246eb526
+      internalID: -1921696439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Contracurva"
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 4860
+        width: 626
+        height: 626
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c8d2ab34a026434a903daefcba11b20
+      internalID: 1045239922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Cruce"
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 4855
+        width: 631
+        height: 631
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7afc487256b7f324cadcb28f28e8f97b
+      internalID: 1837902624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Cruce_Ferrocarril"
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 4854
+        width: 626
+        height: 628
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e347268a2e6307649a01723afc1ef183
+      internalID: -1662647050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Curva"
+      rect:
+        serializedVersion: 2
+        x: 3614
+        y: 4857
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44930f7fd2277914cbc82c363779ca5b
+      internalID: -1790154858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Curva_cerrada"
+      rect:
+        serializedVersion: 2
+        x: 4816
+        y: 4855
+        width: 628
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 101bd07ba048c514bbc7e0b6b1720264
+      internalID: -391517829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Curva_sinuosa"
+      rect:
+        serializedVersion: 2
+        x: 6011
+        y: 4853
+        width: 637
+        height: 628
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a7373ee4b18504c9dc8c20c3d464fb
+      internalID: 551017181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Corriente_de_Agua"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3648
+        width: 631
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c74421cabd62a30418cf7a950e139238
+      internalID: 486096450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Doble_Circulacion"
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 3652
+        width: 632
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2812621cd5c28354d9103d1ea39990dd
+      internalID: -1238057612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Entroque"
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 3650
+        width: 628
+        height: 630
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad24800475565f84f952a633100e8669
+      internalID: 2032162311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Entroque_Delta"
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 3648
+        width: 615
+        height: 636
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9549b2c15e3905a4dba9c239aafe92d3
+      internalID: 2002166547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Ganado"
+      rect:
+        serializedVersion: 2
+        x: 4820
+        y: 3654
+        width: 627
+        height: 628
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9ff1661b1e86cb4aac57916b2d3cd93
+      internalID: 404493165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Glorieta"
+      rect:
+        serializedVersion: 2
+        x: 6018
+        y: 3657
+        width: 624
+        height: 625
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22dd4c1c1c62bd7488a0ca04a50f8129
+      internalID: 1626161169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Grava_suelta"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2465
+        width: 626
+        height: 620
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08aa5e4561df25e4d952f11b43aade1e
+      internalID: -1378379117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Incorporacion_al_Transito"
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 2454
+        width: 625
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a764f13431ef82c4ba6ef3c43c6a0b6d
+      internalID: -400142579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Limite_de_altura"
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 2454
+        width: 633
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2ab8a8adee0d9489bfeab3f12db8ea
+      internalID: -771968912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Limite_de_anchura"
+      rect:
+        serializedVersion: 2
+        x: 3617
+        y: 2458
+        width: 619
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b383b334c73120a40aeecb358357a7e8
+      internalID: -153241117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Maquinaria_Agricola"
+      rect:
+        serializedVersion: 2
+        x: 4822
+        y: 2465
+        width: 617
+        height: 614
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b446cb68a83d654aa71feb4fb9aa81b
+      internalID: 47737216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Paso_peatonal"
+      rect:
+        serializedVersion: 2
+        x: 6017
+        y: 2459
+        width: 627
+        height: 622
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c60fa5b315ce749bd887b689fb4e33
+      internalID: 1876961994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Pediente_peligrosa"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1250
+        width: 620
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0350675340e635448afbc1a44164655
+      internalID: -205133328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Puente_levadizo"
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1263
+        width: 631
+        height: 634
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92c49047c26237144bd1ec25a1d25a8a
+      internalID: 162017927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Reduccion_del_camino"
+      rect:
+        serializedVersion: 2
+        x: 2421
+        y: 1257
+        width: 622
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8e0233e0b206464da1324fc9346ea44
+      internalID: -71348853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_Reduccion_de_camino_lateral"
+      rect:
+        serializedVersion: 2
+        x: 3622
+        y: 1257
+        width: 625
+        height: 626
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b457681e95fbb04da9e5bd9e4863d5d
+      internalID: 150288615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Salida"
+      rect:
+        serializedVersion: 2
+        x: 4809
+        y: 1256
+        width: 636
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5c9d9e83ba8a1429981144cb1f66ec
+      internalID: -968788102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Semaforo"
+      rect:
+        serializedVersion: 2
+        x: 6028
+        y: 1270
+        width: 614
+        height: 608
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd44fcb8f90c6d3479cfc22a1c89a91c
+      internalID: -1596852594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Superficie_derrapante"
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 45
+        width: 626
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99d6a20147373af43a5ef4263f805a75
+      internalID: 1527606837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Termina_pavimento"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 47
+        width: 629
+        height: 625
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfddcbf9d6b36f941b278ace465480a0
+      internalID: 616502773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Trabajadores_en_el_Camino"
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 52
+        width: 627
+        height: 625
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 240c8c006506a3a4b9b3c96b2415ee58
+      internalID: 521549977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Zona_de_derrumbes"
+      rect:
+        serializedVersion: 2
+        x: 3623
+        y: 55
+        width: 618
+        height: 617
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84caeadbe76b96143a94bb5ce098d736
+      internalID: -135535657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "se\xF1ales_preventivas_Zona_escolar"
+      rect:
+        serializedVersion: 2
+        x: 4825
+        y: 46
+        width: 625
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd8164dc81c8392429195b2ae530f342
+      internalID: 156813671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7a53f941c10e9574aaf5d8cd3ad4472a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":6.0},"gridSpriteSize":{"x":1117.0,"y":1132.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      s: 551017181
+      "se\xF1ales_Reduccion_de_camino_lateral": 150288615
+      "se\xF1ales_preventivas_Alto_proximo": 146055572
+      "se\xF1ales_preventivas_Bifurcacion": -1716643517
+      "se\xF1ales_preventivas_Bifurcacion_en_Y": 123570223
+      "se\xF1ales_preventivas_Camino_Dividido": 1480350781
+      "se\xF1ales_preventivas_Camino_Sinuoso": -1169634606
+      "se\xF1ales_preventivas_Ciclistas": -1921696439
+      "se\xF1ales_preventivas_Contracurva": 1045239922
+      "se\xF1ales_preventivas_Corriente_de_Agua": 486096450
+      "se\xF1ales_preventivas_Cruce": 1837902624
+      "se\xF1ales_preventivas_Cruce_Ferrocarril": -1662647050
+      "se\xF1ales_preventivas_Curva": -1790154858
+      "se\xF1ales_preventivas_Curva_cerrada": -391517829
+      "se\xF1ales_preventivas_Curva_sinuosa": 551017181
+      "se\xF1ales_preventivas_Doble_Circulacion": -1238057612
+      "se\xF1ales_preventivas_Entroque": 2032162311
+      "se\xF1ales_preventivas_Entroque_Delta": 2002166547
+      "se\xF1ales_preventivas_Ganado": 404493165
+      "se\xF1ales_preventivas_Glorieta": 1626161169
+      "se\xF1ales_preventivas_Grava_suelta": -1378379117
+      "se\xF1ales_preventivas_Incorporacion_al_Transito": -400142579
+      "se\xF1ales_preventivas_Limite_de_altura": -771968912
+      "se\xF1ales_preventivas_Limite_de_anchura": -153241117
+      "se\xF1ales_preventivas_Maquinaria_Agricola": 47737216
+      "se\xF1ales_preventivas_Paso_peatonal": 1876961994
+      "se\xF1ales_preventivas_Pediente_peligrosa": -205133328
+      "se\xF1ales_preventivas_Puente_levadizo": 162017927
+      "se\xF1ales_preventivas_Reduccion_del_camino": -71348853
+      "se\xF1ales_preventivas_Salida": -968788102
+      "se\xF1ales_preventivas_Semaforo": -1596852594
+      "se\xF1ales_preventivas_Superficie_derrapante": 1527606837
+      "se\xF1ales_preventivas_Termina_pavimento": 616502773
+      "se\xF1ales_preventivas_Trabajadores_en_el_Camino": 521549977
+      "se\xF1ales_preventivas_Zona_de_derrumbes": -135535657
+      "se\xF1ales_preventivas_Zona_escolar": 156813671
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

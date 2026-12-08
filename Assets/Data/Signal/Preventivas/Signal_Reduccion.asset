@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab5d28950748854780f284452887dc1, type: 3}
+  m_Name: Signal_Reduccion
+  m_EditorClassIdentifier: Assembly-CSharp::SignalData
+  signalName: Reduccion de camino
+  description: "Indica a los conductores de veh\xEDculos la proximidad de un estrechamiento
+    o ensanchamiento de la v\xEDa, ya sea por reducci\xF3n o ampliaci\xF3n del n\xFAmero
+    de carriles, o por modificaci\xF3n en forma sim\xE9trica de las dimensiones de
+    la secci\xF3n transversal."
+  group: 0
+  icon: {fileID: -71348853, guid: a8033622caaea65459c92e8714d204f6, type: 3}
+  uiScale: 0.7

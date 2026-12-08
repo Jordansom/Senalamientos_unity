@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab5d28950748854780f284452887dc1, type: 3}
+  m_Name: Signal_derecha
+  m_EditorClassIdentifier: Assembly-CSharp::SignalData
+  signalName: Vuelta a la derecha prohibida
+  description: "Indica a los conductores las intersecciones en las que no se permite
+    dar vuelta a la derecha o a la izquierda, ya sea por tratarse de una v\xEDa en
+    sentido contrario, o por interferir en los movimientos de peatones u otros veh\xEDculos."
+  group: 2
+  icon: {fileID: 1777252822, guid: f61a3b248450060428db81d3f9ab1509, type: 3}
+  uiScale: 0.7

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab5d28950748854780f284452887dc1, type: 3}
+  m_Name: Signal_peatones
+  m_EditorClassIdentifier: Assembly-CSharp::SignalData
+  signalName: 'Prohibido el paso a peatones '
+  description: "Indica a los peatones que se proh\xEDbe la circulaci\xF3n o cruce
+    en cierto sitio de la v\xEDa. Esta se\xF1al se coloca para que s\xF3lo sea visible
+    al tr\xE1nsito peatonal y evite la distracci\xF3n de otros usuarios."
+  group: 2
+  icon: {fileID: 639170910, guid: f61a3b248450060428db81d3f9ab1509, type: 3}
+  uiScale: 0.7

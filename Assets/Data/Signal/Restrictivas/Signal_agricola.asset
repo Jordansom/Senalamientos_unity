@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab5d28950748854780f284452887dc1, type: 3}
+  m_Name: Signal_agricola
+  m_EditorClassIdentifier: Assembly-CSharp::SignalData
+  signalName: Prohibido el paso a maquinaria agricola
+  description: "Indica a los conductores de este tipo de maquinaria que se proh\xEDbe
+    su tr\xE1nsito en un determinado tramo de la v\xEDa."
+  group: 2
+  icon: {fileID: 398520238, guid: f61a3b248450060428db81d3f9ab1509, type: 3}
+  uiScale: 0.7

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab5d28950748854780f284452887dc1, type: 3}
+  m_Name: Signal_Sinuoso
+  m_EditorClassIdentifier: Assembly-CSharp::SignalData
+  signalName: Camino Sinuoso
+  description: "Se emplea para indicar a conductores de veh\xEDculos la proximidad
+    de tres o m\xE1s curvas inversas consecutivas, existiendo una distancia entre
+    el fin de una y el inicio de la siguiente menor a 200 m."
+  group: 0
+  icon: {fileID: -1169634606, guid: a8033622caaea65459c92e8714d204f6, type: 3}
+  uiScale: 0.7

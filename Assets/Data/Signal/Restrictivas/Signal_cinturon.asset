@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab5d28950748854780f284452887dc1, type: 3}
+  m_Name: Signal_cinturon
+  m_EditorClassIdentifier: Assembly-CSharp::SignalData
+  signalName: "Uso obligatorio del cintur\xF3n de seguridad "
+  description: "Indica la obligaci\xF3n del uso del cintur\xF3n de seguridad para
+    todos los ocupantes de los veh\xEDculos en tr\xE1nsito."
+  group: 2
+  icon: {fileID: -576984076, guid: f61a3b248450060428db81d3f9ab1509, type: 3}
+  uiScale: 0.7

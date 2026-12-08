@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab5d28950748854780f284452887dc1, type: 3}
+  m_Name: Signal_peatonal
+  m_EditorClassIdentifier: Assembly-CSharp::SignalData
+  signalName: Paso peatonal
+  description: "Indica a los conductores de veh\xEDculos la proximidad de un cruce
+    con alta afluencia de peatones, o de una zona adyacente a la v\xEDa con presencia
+    de ni\xF1os jugando"
+  group: 0
+  icon: {fileID: 1876961994, guid: a8033622caaea65459c92e8714d204f6, type: 3}
+  uiScale: 0.7
