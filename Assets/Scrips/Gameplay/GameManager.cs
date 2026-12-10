@@ -78,6 +78,10 @@ public class GameManager : MonoBehaviour
     private bool _juegoTerminando = false; // se activa cuando se llama a TerminarJuego
     private bool _juegoFinalizado = false; // cuando la corrutina de finalización terminó
 
+    // Modo práctica del tutorial: mientras tenga valor no se cuentan aciertos ni errores
+    // y, al acabar una actividad, se avisa aquí en vez de pasar a la siguiente.
+    public System.Action alTerminarPractica;
+
     void Start()
     {
         panelFinal.SetActive(false);
@@ -114,6 +118,7 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log($"=== INICIANDO JUEGO - MODO: {modo} ===");
 
+        alTerminarPractica = null;
         modoActual = modo;
         contadorActividades = 0;
         contadorAciertos = 0;
@@ -240,6 +245,12 @@ public class GameManager : MonoBehaviour
 
     public void GenerarSiguienteActividad()
     {
+        if (alTerminarPractica != null)
+        {
+            alTerminarPractica();
+            return;
+        }
+
         // Si el juego ya terminó o está terminando, NO hacer nada
         if (_juegoTerminando || !juegoEnCurso) return;
 
@@ -352,6 +363,7 @@ public class GameManager : MonoBehaviour
 
     public void RegistrarAcierto()
     {
+        if (alTerminarPractica != null) return;
         contadorAciertos++;
         ActualizarDisplayAciertos();
     }
@@ -359,6 +371,7 @@ public class GameManager : MonoBehaviour
     // 🔧 NUEVO: Registrar un error
     public void RegistrarError(ErrorData error)
     {
+        if (alTerminarPractica != null) return;
         erroresRegistrados.Add(error);
         Debug.Log($"Error registrado: {error.nombreSenal}");
     }
